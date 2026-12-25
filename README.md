@@ -6,6 +6,8 @@ Aplicação web simples e responsiva para realização de sorteios do jogo tradi
 
 Facilitar a condução de rodadas de bingo diretamente pelo navegador, sorteando números aleatórios de **01 a 80** sem repetições e exibindo o histórico de números já sorteados de forma clara e organizada.
 
+**Acesse online (GitHub Pages):** https://josehroberto.github.io/bingo/
+
 ## Recursos Existentes
 
 - **Sorteio aleatório sem repetição**: Sorteia números de `01` a `80` garantindo que um número já sorteado não seja exibido novamente na mesma rodada.
