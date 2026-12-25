@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bingo Tradicional</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Bingo Tradicional</h1>
+      <p class="subtitle">Sorteio de 01 a 80</p>
+    </header>
+
+    <section class="draw-section" aria-label="Área do sorteio">
+      <div class="current-ball" id="current-number" aria-live="polite">--</div>
+      <div class="controls">
+        <button type="button" id="draw-btn" class="btn-primary">SORTEAR</button>
+        <button type="button" id="reset-btn" class="btn-secondary">Nova Rodada</button>
+      </div>
+      <p class="status-text" id="status-text">Restam 80 números</p>
+    </section>
+
+    <section class="history-section" aria-label="Lista números sorteados">
+      <h2>Lista números sorteados</h2>
+      <ul class="drawn-list" id="drawn-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
