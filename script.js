@@ -5,6 +5,9 @@ const drawBtn = document.getElementById("draw-btn");
 const resetBtn = document.getElementById("reset-btn");
 const statusTextEl = document.getElementById("status-text");
 const drawnListEl = document.getElementById("drawn-list");
+const confirmModal = document.getElementById("confirm-modal");
+const cancelResetBtn = document.getElementById("cancel-reset-btn");
+const confirmResetBtn = document.getElementById("confirm-reset-btn");
 
 let availableNumbers = [];
 let drawnNumbers = [];
@@ -65,7 +68,41 @@ function drawNumber() {
   updateStatus();
 }
 
+function openConfirmModal() {
+  confirmModal.classList.remove("hidden");
+  cancelResetBtn.focus();
+}
+
+function closeConfirmModal() {
+  confirmModal.classList.add("hidden");
+}
+
+function handleResetClick() {
+  if (drawnNumbers.length === 0) {
+    initRound();
+    return;
+  }
+  openConfirmModal();
+}
+
 drawBtn.addEventListener("click", drawNumber);
-resetBtn.addEventListener("click", initRound);
+resetBtn.addEventListener("click", handleResetClick);
+cancelResetBtn.addEventListener("click", closeConfirmModal);
+confirmResetBtn.addEventListener("click", () => {
+  closeConfirmModal();
+  initRound();
+});
+
+confirmModal.addEventListener("click", (event) => {
+  if (event.target === confirmModal) {
+    closeConfirmModal();
+  }
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !confirmModal.classList.contains("hidden")) {
+    closeConfirmModal();
+  }
+});
 
 initRound();
