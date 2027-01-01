@@ -15,7 +15,7 @@ Facilitar a condução de rodadas de bingo diretamente pelo navegador, sorteando
 - **Destaque do número atual**: Exibe o último número sorteado em destaque com fonte ampliada.
 - **Lista de números sorteados**: Mostra todos os números já sorteados na rodada em **ordem numérica crescente**.
 - **Contador de números restantes**: Informa quantos números ainda restam no globo.
-- **Botão "Nova Rodada"**: Reinicia o sorteio, limpando a lista e restaurando os 80 números disponíveis.
+- **Botão "Nova Rodada"**: Reinicia o sorteio, limpando a lista e restaurando os 80 números disponíveis. Quando já houver números sorteados, exibe um alerta de confirmação (*"Tem certeza?"* com **Continuar** e **Cancelar**) para evitar cliques acidentais.
 - **Layout responsivo**: Adaptado para telas de desktop e dispositivos móveis.
 
 ## Estrutura de Arquivos
