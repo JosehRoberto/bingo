@@ -59,6 +59,9 @@ function drawNumber() {
   drawnNumbers.push(selected);
 
   currentNumberEl.textContent = formatNumber(selected);
+  currentNumberEl.classList.remove("animate");
+  void currentNumberEl.offsetWidth;
+  currentNumberEl.classList.add("animate");
   renderDrawnList();
 
   if (availableNumbers.length === 0) {
